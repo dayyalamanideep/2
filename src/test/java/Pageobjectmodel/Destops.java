@@ -18,6 +18,9 @@ WebElement lnkdestops;
 @FindBy(xpath="//a[text()='Mac (1)']")
 WebElement lnlmac;
 
+@FindBy(xpath = "//a[text() ='Show AllDesktops']")
+WebElement lnkalldestops;
+
 
 public void clikdestops()
 {
@@ -29,6 +32,10 @@ public void clickmac()
 	lnlmac.click();
 }
 
+public void clickalldestops()
+{
+	lnkalldestops.click();
+}
 
 
 	}

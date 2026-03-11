@@ -15,7 +15,7 @@ public class Accountlogin extends Basepage {
 WebElement email;
 
 @FindBy(id ="input-password")
-WebElement password ;
+ private WebElement password ;
 
 @FindBy(xpath ="//input[@value = 'Login']")
 WebElement btnlogin;

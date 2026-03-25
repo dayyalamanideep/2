@@ -23,7 +23,7 @@ public void search(String text)
 	searchsendtext.sendKeys(text);
 }
  
-public void clicksearch()
+public void search()
 {
 	clicksearchbutton.click();
 }

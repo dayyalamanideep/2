@@ -24,6 +24,8 @@ public class Homepage extends Basepage{
 	@FindBy(xpath="//div[@class='list-group']//a[text()='Logout']")
 	WebElement lnklogout;
 	
+	@FindBy(xpath ="(//a[text()='Forgotten Password'])[1]")
+	WebElement lnkforgotpassword;
 public void myaccount()
 {
 	lnkmyaccount.click();
@@ -42,5 +44,10 @@ public void clicklogin()
 public void clicklogout()
 {
 	lnklogout.click();
+}
+
+public void clickforgotpassword()
+{
+	lnkforgotpassword.click();
 }
 }

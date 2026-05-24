@@ -12,7 +12,7 @@ public class Accountlogin extends Basepage {
 	}
 	
 @FindBy(id = "input-email")
-WebElement email;
+ private WebElement email;
 
 @FindBy(id ="input-password")
  private WebElement password ;
